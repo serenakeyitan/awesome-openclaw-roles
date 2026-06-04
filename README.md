@@ -81,6 +81,7 @@ Build drip campaigns, manage subscriber lists, and automate lifecycle emails at 
 | Name <img width="250" height="1"> | Description <img width="700" height="1"> |
 |------|-------------|
 | [Resend MCP](https://github.com/resend/mcp-send-email) | Official Resend MCP for sending emails, managing contacts, broadcasts, and scheduling. ⭐454 |
+| [Sequenzy Email Marketing](https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing) | Operate Sequenzy lifecycle email marketing and transactional email workflows: subscribers, segments, campaigns, sequences, templates, and stats. |
 
 ### KOL & Influencer Discovery
 
