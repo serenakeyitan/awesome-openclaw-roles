@@ -386,6 +386,7 @@ Find decision-makers, scrape profiles, enrich company data, and build targeted p
 | Name <img width="250" height="1"> | Description <img width="700" height="1"> |
 |------|-------------|
 | [LinkedIn MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) | Scrape LinkedIn profiles, companies, and job posts for lead research and prospecting. ⭐965 |
+| [LinkedIn Skill](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin) | Research LinkedIn profiles and companies, send messages and connection requests, publish posts, react, comment, and run LinkedIn workflows through Linked API. |
 | [Apollo](https://github.com/openclaw/skills/tree/main/skills/jhumanj/apollo/SKILL.md) | Interact with Apollo.io for people and org enrichment, search, and list management. |
 | [Data Enricher](https://github.com/openclaw/skills/tree/main/skills/visualdeptcreative/data-enricher/SKILL.md) | Enrich prospect lists with verified email addresses and company data. |
 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Powerful web scraping — extract structured data from any website for lead research and competitive intelligence. ⭐5.7k |
