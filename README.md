@@ -251,6 +251,7 @@ Publish once, distribute everywhere — schedule posts across 28+ channels from 
 
 | Name <img width="250" height="1"> | Description <img width="700" height="1"> |
 |------|-------------|
+| [BulkPublish social media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) | Reusable, agent-agnostic skills for planning, adapting, reviewing, scheduling, and publishing social content through the [BulkPublish API](https://github.com/azeemkafridi/bulkpublish-api), with [MCP documentation](https://app.bulkpublish.com/docs). |
 | [Postiz](https://clawhub.ai/nevo-david/postiz) | Schedule and publish to 28+ channels — X, Instagram, TikTok, YouTube, LinkedIn, Threads, Facebook, Reddit, and more. ⭐27k |
 
 ### Twitter / X
