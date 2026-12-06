@@ -81,6 +81,7 @@ Build drip campaigns, manage subscriber lists, and automate lifecycle emails at 
 | Name <img width="250" height="1"> | Description <img width="700" height="1"> |
 |------|-------------|
 | [Resend MCP](https://github.com/resend/mcp-send-email) | Official Resend MCP for sending emails, managing contacts, broadcasts, and scheduling. ⭐454 |
+| [Poptin - Email Marketing & Pop Ups](https://clawhub.ai/poptin/plugins/poptin) | OpenClaw plugin for drafting email campaigns, building audience segments, and comparing popup and signup form performance through Poptin. |
 
 ### KOL & Influencer Discovery
 
